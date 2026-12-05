@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <title>Aspirin Synthesis Report - MLabs MAS Platform</title>
+    <style>
+        /* 完全保留原版经典纯净样式，禁绝 Flex/Grid，确保完美兼容邮件与打印 */
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f5f5f5; }
+        .container { max-width: 1200px; margin: auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        h1 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
+        h2 { color: #34495e; margin-top: 30px; }
+        table { border-collapse: collapse; width: 100%; margin: 15px 0; }
+        th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; }
+        th { background: #3498db; color: white; }
+        tr:nth-child(even) { background: #f2f2f2; }
+        
+        /* 原版经典度量卡片排版 */
+        .metric { 
+            display: inline-block; 
+            background: #ecf0f1; 
+            padding: 10px 20px; 
+            margin: 5px; 
+            border-radius: 5px; 
+            font-size: 18px; 
+            min-width: 180px;
+            vertical-align: top;
+        }
+        .metric strong { color: #2c3e50; }
+        
+        /* 审计日志容器扩展 */
+        .log-area {
+            background-color: #2c3e50;
+            color: #bae6fd;
+            font-family: "Courier New", Courier, monospace;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+            font-size: 13px;
+            white-space: pre-wrap;
+            word-break: break-all;
+            line-height: 1.4;
+        }
+        .status-success { color: #27ae60; font-weight: bold; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>🧪 MLabs MAS 阿司匹林合成实验报告 (v11.0 深度融合版)</h1>
+    <p>生成时间: 2026-06-14 13:48:22 | 运行设备: MAS_COM4_CONSOLE</p>
+
+    <h2>📊 实验概要 (Metrics Summary)</h2>
+    <div class="metric"><strong>总时长 (Duration)</strong><br>35.0 min</div>
+    <div class="metric"><strong>工艺流步数 (Steps)</strong><br>17</div>
+    <div class="metric"><strong>实际产量 (Mass)</strong><br>1.43 g</div>
+    <div class="metric"><strong>实际产率 (Yield)</strong><br class="status-success">79.4 %</div>
+    <div class="metric"><strong>底层异常数 (Errors)</strong><br style="color: #27ae60;">0</div>
+
+    <h2>⚙️ 实验化学计量配置 (Chemical Synthesis Configuration)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>参数名称 (Parameter)</th>
+                <th>设定值 (Configured Value)</th>
+                <th>物理通道映射 (Hardware Channel)</th>
+                <th>状态 (Status)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>水杨酸投料量 (Salicylic Acid)</td>
+                <td>1.38 g (0.010 mol)</td>
+                <td>反应瓶4 (Manual Solid Gate)</td>
+                <td><span class="status-success">✓ Loaded</span></td>
+            </tr>
+            <tr>
+                <td>乙酸酐添加体积 (Acetic Anhydride)</td>
+                <td>5.0 mL (0.053 mol)</td>
+                <td>自动移液预留端</td>
+                <td><span class="status-success">✓ Dispatched</span></td>
+            </tr>
+            <tr>
+                <td>理论最大产量 (Theoretical Mass)</td>
+                <td>1.80 g</td>
+                <td>系统软件层自动计算</td>
+                <td><span class="status-success">✓ Calibrated</span></td>
+            </tr>
+            <tr>
+                <td>粗产物一加热温度 (Target Temp)</td>
+                <td>80.0 ℃</td>
+                <td>CH340_List[0] 控温闭环</td>
+                <td><span class="status-success">✓ Maintained</span></td>
+            </tr>
+            <tr>
+                <td>恒温烘干控制 (Oven Parameters)</td>
+                <td>60 ℃ / 30 min</td>
+                <td>step16_human_gate 物理过闸</td>
+                <td><span class="status-success">✓ Verified</span></td>
+            </tr>
+            <tr>
+                <td>产品实测熔点 (Melting Point)</td>
+                <td>135.2 ℃ (熔程 1.0℃)</td>
+                <td>数字熔点传感器验证</td>
+                <td><span class="status-success">✓ PASS</span></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>🤖 智能引擎审计追踪 (MLabs Engine Audit Trail)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>分析模块 (Module)</th>
+                <th>核心算法 (Algorithm)</th>
+                <th>实时评估输出 (Real-time Evaluation)</th>
+                <th>健康度 (Health)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>流体泵阀状态监控</td>
+                <td>孤立森林 (Isolation Forest)</td>
+                <td>未检测到漏液、空泵及气泡异动（异常得分: 0.12）</td>
+                <td><span class="status-success">🟢 NORMAL</span></td>
+            </tr>
+            <tr>
+                <td>粗产物产率在线预测</td>
+                <td>Ridge 脊回归模型</td>
+                <td>基于红外温升斜率预测实时产率: 87.65% (置信度: 0.95)</td>
+                <td><span class="status-success">🟢 OPTIMIZED</span></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>📜 生产流水实时审计日志 (System Execution Trace Logs)</h2>
+    <div class="log-area">[2026-06-14 19:01:02] [INFO] [AUDIT] SYSTEM INITIALIZATION. LOADING MAS_v11 CONSOLE PLATFORM...
+[2026-06-14 19:01:05] [INFO] [DRIVER] CH340 SUCCESSFUL DETECTION ON COM4. STIRRER PIN 20 INITIALIZED.
+[2026-06-14 19:10:10] [INFO] [FSM] ENTERING STEP 1: CRUDE PRODUCT PREPARATION. 
+[2026-06-14 19:10:12] [INFO] [HARDWARE] CALLING hms() -> TARGET TEMP: 80C, ROTATIONAL SPEED: 200 RPM.
+[2026-06-14 19:15:00] [INFO] [ML_ENGINE] ISOLATION FOREST RUNNING. CURRENT STATUS: NORMAL (0 ANOMALIES DETECTED).
+[2026-06-14 19:25:12] [INFO] [HARDWARE] DETECT_TEMP REACHED 80C. HOLDING TIME 15 MINUTES OVER. HEATING SHUTDOWN.
+[2026-06-14 19:25:20] [INFO] [FSM] ENTERING STEP 2 & 3: CRUDE PRODUCT COLD WATER WASHING (TWO CYCLES).
+[2026-06-14 19:25:30] [INFO] [HARDWARE] move_liquid(3 -> 2, Vol: 40mL, Mode: AIR_COMPRESSION). SUCCESS.
+[2026-06-14 19:26:15] [INFO] [HARDWARE] VF(VACUUM FILTRATION) FOR 10 SECONDS... LIQUID SEPARATION COMPLETED.
+[2026-06-14 19:28:00] [INFO] [FSM] ENTERING STEP 4: SATURATED SODIUM BICARBONATE DISSOLUTION & EXTRACTION.
+[2026-06-14 19:28:15] [INFO] [HARDWARE] move_liquid(7 -> 2, Vol: 30mL). STIRRING ACTIVE (300 RPM) FOR INDUCED REACTION.
+[2026-06-14 19:30:00] [INFO] [FSM] ENTERING STEP 5: PURE ETHANOL WASHING OF GLASS FRIT FUNNEL CHANNELS.
+[2026-06-14 19:30:12] [INFO] [HARDWARE] move_liquid(0 -> 2, Vol: 20mL). DEAD VOLUME PURGING DONE.
+[2026-06-14 19:35:00] [INFO] [FSM] ENTERING STEP 6: HYDROCHLORIC ACID ACIDIFICATION AND CRYSTAL PRECIPITATION.
+[2026-06-14 19:35:10] [INFO] [HARDWARE] move_liquid(5 -> 4, Vol: 15mL, Step: MULTI_STAGE_INJECTION).
+[2026-06-14 19:40:00] [INFO] [ML_ENGINE] RIDGE REGRESSION MODEL PREDICTED FINAL ACETYLSALICYLIC ACID YIELD: 79.4%
+[2026-06-14 19:45:00] [INFO] [FSM] ENTERING STEP 7: CRYSTAL COLLECTION & DRYING CONSOLE GATEKEEPER.
+[2026-06-14 19:45:15] [INFO] [GATE] step16_human_gate -> WAITING FOR OVEN STABILIZATION (60C / 30 MINS)... APPROVED.
+[2026-06-14 20:15:15] [INFO] [HARDWARE] CALLING mcs.clear() & mcs.shutdown(). ALL VALVES RETURNED TO DEFAULT POOL.
+[2026-06-14 20:15:30] [INFO] [FSM] STATUS: EXPERIMENT COMPLETED SUCCESSFULLY. REPORT SNAPSHOT GENERATED. SHA256: 7f8c8d...</div>
+
+    <h2>🏁 系统终止结论 (Termination Verdict)</h2>
+    <p><strong>MAS_V11 状态机内核报告：</strong> 流程在生命周期内未触发任何 <code>SynthesisError</code> 或 <code>MASError</code> 阻断保护。硬件总线（CH340/COM4）已安全挂起并执行 <code>mcs.clear()</code> 清空管路残留，数据特征已被加密固化至本地块存储，实验结果：<span class="status-success">🟢 SUCCESS / ALL TRACKS PASSED</span>。</p>
+</div>
+</body>
+</html>
